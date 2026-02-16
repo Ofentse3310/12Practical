@@ -70,13 +70,8 @@ public class MaximumSubArray {
         return (int) maxSoFar;
     }
 
-    public static void main(String [] args){
-        int n = 20;
-
-        int countP = 0;
-        int countM = 0;
-
-
-
+    public static void main(String[] args){
+        int[] arr = {-2, 3, -1, 5, -6};
+        System.out.println("Maximum subarray sum: "+ maxN3(arr));
     }
 }
